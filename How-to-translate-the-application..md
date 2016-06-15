@@ -6,7 +6,7 @@
 
 ---------
 ### Template Files
-Inside the `locales` folder, there are POT files containing the translation templates:
+Inside the `locale` folder, there are POT files containing the translation templates:
 
 * `polychromatic-controller.pot` = Main Controller Application
 * `polychromatic-tray-applet` = Tray Applet
