@@ -48,4 +48,4 @@ When new or old strings come and go, the PO file will need to be updated. This c
 
 ![screenshot at 2016-06-15 22-02-51](https://cloud.githubusercontent.com/assets/13032135/16097285/ff551be4-3344-11e6-89ac-8b18bd385717.png)
 
-If the templates are outdated, run `scripts/generate-pots.sh` first.
+If the templates are outdated, run `tools/generate-pots.sh` first.
